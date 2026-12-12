@@ -175,4 +175,4 @@ All 28 tests validate exact mathematical results, edge cases (empty inputs, miss
 ## Live Deployment
 
 - **GitHub Repository:** https://github.com/krushna-67/probability_playground
-- **Streamlit Community Cloud URL:** *Pending deployment connection on https://share.streamlit.io/ (entry point: `app.py`, branch: `main`).*
+- **Live Application:** https://probabilityplayground-nc9lfqjnjpxfitonxqjcy4.streamlit.app/
