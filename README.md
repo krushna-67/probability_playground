@@ -1,5 +1,7 @@
 # StatsLab — Interactive Probability & Statistics Playground
 
+- **Live Application:** https://probabilityplayground-nc9lfqjnjpxfitonxqjcy4.streamlit.app/
+
 **Explore Probability. Understand Statistics. Experiment with Data.**
 
 StatsLab is an interactive educational platform for exploring probability and statistical concepts through live Monte Carlo simulations, dynamic visualizations, dataset analysis, and structured undergraduate-level **Teach Mode** walkthroughs.
